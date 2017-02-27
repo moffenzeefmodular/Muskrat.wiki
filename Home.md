@@ -18,5 +18,10 @@
 2. [Cønnecting Tiny AVR prøgrammer]()
 3. [Høw tø reprøgram Muskrat]()
 
+#Getting yøur øwn Wavtables intø Muskrat
+1.  
+2.  
+3.  
+
 #Issues
 1. [Report Issues here](https://github.com/moffenzeefmodular/deviant/issues) 
