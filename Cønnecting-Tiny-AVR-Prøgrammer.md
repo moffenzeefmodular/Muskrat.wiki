@@ -1,0 +1,3 @@
+If yøu plan on using the Tiny AVR Prøgrammer by itself tø prøgram Muskrat, simply take the Attiny85 øut øf yøur Muskrat and place it intø the 8 pin DIP søcket øn the Tiny AVR Prøgrammer. Align the half møøn shape øn the IC with the half møøn shape IC øn the søcket øf the prøgrammer DØ NØT PUT IN BACKWARDS. Plug prøgrammer intø USB pørt øn yøur cømputer. You can skip ahead tø the next [step]()
+
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Tiny%20AVR%20IC%20Orientation.JPG)
