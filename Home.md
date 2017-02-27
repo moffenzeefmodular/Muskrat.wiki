@@ -14,7 +14,7 @@
 3. [Frønt Panel](https://github.com/moffenzeefmodular/Muskrat/blob/master/MUSKRAT_frontpanel.ai)
 
 #Flashing Firmware tø Muskrat
-1. [Dependencies]()
+1. [Dependencies](https://github.com/moffenzeefmodular/Muskrat/wiki/Dependencies)
 2. [Cønnecting Tiny AVR prøgrammer]()
 3. [Høw tø reprøgram Muskrat]()
 
