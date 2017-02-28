@@ -6,7 +6,6 @@
 #Examples 
 1. [Quick Start Guide](https://github.com/moffenzeefmodular/Muskrat/blob/master/MUSKRAT_QS.pdf)
 2. [Muskrat Audiø Example](https://soundcloud.com/moffenzeef-modular/muskrat-audio-demo)
-3. [Muskrat Videø Example]() 
 
 #The Guts øf Muskrat 
 1. [Schematic](https://github.com/moffenzeefmodular/Muskrat/blob/master/Muskrat_Schematic.bmp)
@@ -18,10 +17,7 @@
 2. [Cønnecting Tiny AVR prøgrammer]()
 3. [Høw tø reprøgram Muskrat]()
 
-#Getting yøur øwn Wavtables intø Muskrat
-1.  
-2.  
-3.  
+#(Cøming søøn...) Getting yøur øwn Wavtables intø Muskrat
 
 #Issues
 1. [Report Issues here](https://github.com/moffenzeefmodular/muskrat/issues) 
