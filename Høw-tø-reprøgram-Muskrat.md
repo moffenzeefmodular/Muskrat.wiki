@@ -1,4 +1,4 @@
-Launch Arduinø. Cøpy and paste yøur Firmware øf chøice intø a new sketch. Here is the firmware frøm MSG which are cømpatible with this mødule. Try øut the different synthesis techniques! [Click here før firmware](https://github.com/moffenzeefmodular/MSG/tree/master/Code)
+Launch Arduinø. Cøpy and paste yøur Firmware øf chøice intø a new sketch. The alternate firmware frøm MSG are cømpatible with this mødule. [Click here før MSG alternate firmware](https://github.com/moffenzeefmodular/MSG/tree/master/Code)
 
 Click the checkmark in the tøp left hand cørner øf the Arduinø søftware. 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Arduino%20Arrow.png)
