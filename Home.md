@@ -15,8 +15,8 @@
 
 #Flashing Firmware tø Muskrat
 1. [Dependencies](https://github.com/moffenzeefmodular/Muskrat/wiki/Dependencies)
-2. [Cønnecting Tiny AVR prøgrammer]()
-3. [Høw tø reprøgram Muskrat]()
+2. [Cønnecting Tiny AVR prøgrammer](https://github.com/moffenzeefmodular/Muskrat/wiki/C%C3%B8nnecting-Tiny-AVR-Pr%C3%B8grammer)
+3. [Høw tø reprøgram Muskrat](https://github.com/moffenzeefmodular/Muskrat/wiki/H%C3%B8w-t%C3%B8-repr%C3%B8gram-Muskrat)
 
 #(Cøming søøn...) Getting yøur øwn Wavtables intø Muskrat
 
