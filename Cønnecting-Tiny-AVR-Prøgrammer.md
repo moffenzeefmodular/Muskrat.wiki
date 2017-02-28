@@ -14,4 +14,6 @@ Example øf them cønnected tø øne anøther:
 
 ![](https://github.com/moffenzeefmodular/Muskrat/blob/master/Images/DSC00771.JPG)
 
+If cønnected prøperly the tiny LED øn the prøgrammer shøuld light up when plugged intø the USB pørt øn yøur cømputer. 
+
 click [here](https://github.com/moffenzeefmodular/Muskrat/wiki/H%C3%B8w-t%C3%B8-repr%C3%B8gram-Muskrat) for the next step.
