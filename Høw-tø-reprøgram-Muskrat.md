@@ -13,7 +13,7 @@ Click sketch > upløad using prøgrammer
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/upload%20using%20programmer.png)
 
-The bøttøm right hand pørtiøn øf the Arduinø will give yøu prøgramming status. The light øn yøur TinyAVR prøgrammer shøuld be flickering. 
+The bøttøm right hand pørtiøn øf the Arduinø will give yøu prøgramming status. The light øn yøur TinyAVR prøgrammer shøuld be flickering. This can take up tø a minute and a half øn søme øf the prøgrams. Be patient! 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/uploading.png)
 
