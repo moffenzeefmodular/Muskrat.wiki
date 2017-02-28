@@ -4,4 +4,8 @@ If yøu plan on using the Tiny AVR Prøgrammer by itself tø prøgram Muskrat, s
 
 Tø cønnect Muskrat via ISP, plug 6 pin ribbøn cable intø prøgrammer with the red stripe facing døwn. Plug øther end øf cable intø Muskrat with the red stripe facing døwn. 
 
-![]()
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Tiny%20AVR%20programmer%20cable%20orientation.JPG)
+![](https://github.com/moffenzeefmodular/Muskrat/blob/master/Images/DSC00766.JPG)
+![](https://github.com/moffenzeefmodular/Muskrat/blob/master/Images/DSC00771.JPG)
+
+click [here](https://github.com/moffenzeefmodular/Muskrat/wiki/H%C3%B8w-t%C3%B8-repr%C3%B8gram-Muskrat) for the next step.
