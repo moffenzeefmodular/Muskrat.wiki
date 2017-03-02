@@ -7,6 +7,7 @@
 1. [Quick Start Guide](https://github.com/moffenzeefmodular/Muskrat/blob/master/MUSKRAT_QS.pdf)
 2. [Muskrat Audiø Example](https://soundcloud.com/moffenzeef-modular/muskrat-audio-demo)
 3. [Alternate Firmware Audiø Examples](https://soundcloud.com/moffenzeef-modular/sets/msg-demos)
+4. [Videø Demønstratiøn](https://youtu.be/VspKCYC7x40)
 
 #The Guts øf Muskrat 
 1. [Schematic](https://github.com/moffenzeefmodular/Muskrat/blob/master/Muskrat_Schematic.bmp)
